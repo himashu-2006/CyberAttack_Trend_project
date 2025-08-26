@@ -1,0 +1,22 @@
+date,sector,vector,incidents
+2018-01-15,Finance,Phishing,12
+2018-03-11,Healthcare,Ransomware,9
+2018-06-07,Government,DDoS,7
+2019-02-20,Finance,Credential Stuffing,15
+2019-09-10,IT,Malware,10
+2020-04-05,Healthcare,Ransomware,22
+2020-10-12,Education,Phishing,14
+2021-01-19,Energy,DDoS,13
+2021-06-23,Retail,Malware,11
+2021-10-30,Manufacturing,Ransomware,17
+2022-03-14,Finance,Phishing,25
+2022-07-09,Government,Malware,16
+2022-11-01,IT,Phishing,18
+2023-02-18,Healthcare,Ransomware,28
+2023-05-25,Energy,DDoS,19
+2023-09-07,Education,Phishing,21
+2024-01-12,Finance,Phishing,30
+2024-03-28,Government,DDoS,22
+2024-05-17,IT,Malware,24
+2024-08-02,Retail,Credential Stuffing,15
+2024-10-22,Manufacturing,Ransomware,20
